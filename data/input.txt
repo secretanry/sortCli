@@ -1,0 +1,10 @@
+zebra
+apple
+banana
+cherry
+elephant
+dog
+cat
+ant
+zebra
+apple
