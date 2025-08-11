@@ -59,7 +59,8 @@ run: build
 
 install: build
 	@echo "Installing $(BINARY_NAME)..."
-	$(GOCMD) install ./cmd
+	@cp $(BUILD_DIR)/$(BINARY_NAME) $(shell go env GOPATH)/bin/
+	@echo "Installed to $(shell go env GOPATH)/bin/$(BINARY_NAME)"
 
 example: build
 	@echo "Creating example input file..."
